@@ -10,25 +10,37 @@ This project builds an interactive Power BI dashboard to analyze procurement ope
 Tools Used
 
 Power BI
+
 Power Query
+
 DAX
 
 Key KPIs
 
-Total Procurement Spend,
-Total Purchase Orders,
-Average Lead Time,
-Average Delivery Delay,
-On-Time Delivery Rate,
+Total Procurement Spend
+
+Total Purchase Orders
+
+Average Lead Time
+
+Average Delivery Delay
+
+On-Time Delivery Rate
 
 Dashboard Pages
-Procurement Overview,
-Supplier Performance,
-Operational Insights,
+
+Procurement Overview
+
+Supplier Performance
+
+Operational Insights
 
 Key Insights
 
-Identify top suppliers by procurement spend,
-Evaluate supplier reliability using lead time and delivery delays,
-Monitor on-time delivery performance,
-Analyze procurement demand across plants and departments,
+Identify top suppliers by procurement spend
+
+Evaluate supplier reliability using lead time and delivery delays
+
+Monitor on-time delivery performance
+
+Analyze procurement demand across plants and departments
