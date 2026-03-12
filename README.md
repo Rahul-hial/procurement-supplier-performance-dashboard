@@ -15,16 +15,16 @@ DAX
 
 Key KPIs
 
-Total Procurement Spend
-Total Purchase Orders
-Average Lead Time
-Average Delivery Delay
-On-Time Delivery Rate
+Total Procurement Spend,
+Total Purchase Orders,
+Average Lead Time,
+Average Delivery Delay,
+On-Time Delivery Rate,
 
 Dashboard Pages
-Procurement Overview
-Supplier Performance
-Operational Insights
+Procurement Overview,
+Supplier Performance,
+Operational Insights,
 
 Key Insights
 
