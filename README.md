@@ -1,4 +1,5 @@
 Procurement & Supplier Performance Dashboard
+
 Business Problem
 
 Procurement teams often lack clear visibility into supplier performance, procurement spending, and operational demand across departments and locations. Without proper analytics, organizations may face supplier delays, inefficient spending, and poor supply chain planning.
@@ -15,6 +16,7 @@ Power Query
 
 DAX
 
+
 Key KPIs
 
 Total Procurement Spend
@@ -27,6 +29,7 @@ Average Delivery Delay
 
 On-Time Delivery Rate
 
+
 Dashboard Pages
 
 Procurement Overview
@@ -34,6 +37,7 @@ Procurement Overview
 Supplier Performance
 
 Operational Insights
+
 
 Key Insights
 
