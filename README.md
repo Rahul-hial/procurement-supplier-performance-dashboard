@@ -28,7 +28,7 @@ Operational Insights,
 
 Key Insights
 
-Identify top suppliers by procurement spend
-Evaluate supplier reliability using lead time and delivery delays
-Monitor on-time delivery performance
-Analyze procurement demand across plants and departments
+Identify top suppliers by procurement spend,
+Evaluate supplier reliability using lead time and delivery delays,
+Monitor on-time delivery performance,
+Analyze procurement demand across plants and departments,
